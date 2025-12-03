@@ -1,10 +1,10 @@
-import "./App.css";
-import HelloWorldComponent from "./hello-world/hello-world-component";
+import React from "react";
+import FlexBoxComponent from "./hello-world/FlexBoxComponent.jsx";
+import Login from "./hello-world/login";
+import Register from "./hello-world/register";
 
-function App() {
-  return(
-    <HelloWorldComponent/>
-  )
-}
+const App = () => {
+  return <FlexBoxComponent />;
+};
 
 export default App;

@@ -1,7 +1,21 @@
 import React from "react";
-const HelloWorldComponent=()=>{
-    return(
-        <h1>Hi I am nishanth </h1>
-    )
+import { FlexBoxStyle } from "./flex-box-style.js";
+const FlexBoxComponent = () => {
+    return (
+        <FlexBoxStyle>
+            <div class="sc">
+                <div class="element">
+                    <div class="element__item">
+                        <h2 class="title">Learners Today, Leaders Tomorrow</h2>
+                        <p class="sub-title">
+                            With our continuous research and development, we provide 
+                            you with an excellent Aptitude training.
+                            </p>
+                    </div>
+                </div>
+            </div>
+        </FlexBoxStyle>
+    );
 }
-export default HelloWorldComponent;
+
+export default FlexBoxComponent;
